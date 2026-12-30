@@ -1,0 +1,22 @@
+{
+  "channel": "flusight_hub",
+  "hub_versions_known": 137,
+  "iso_week": 53,
+  "iso_year": 2026,
+  "newest_hub_version": {
+    "committed_at": "2026-12-30T17:13:36Z",
+    "message": "Update target-hospital-admissions.csv",
+    "sha": "18631332e99e94ccf7d8052d274162b0305524f7"
+  },
+  "provenance": {
+    "channel": "flusight_hub_tip",
+    "observed_at": "2026-12-30T23:10:03.825913+00:00",
+    "request_url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/main/target-data/target-hospital-admissions.csv"
+  },
+  "run_at": "2026-12-30T23:09:27.035110+00:00",
+  "run_attempt": "1",
+  "runner": "52812831765",
+  "scheduled_runner": true,
+  "tip_rows": 13569,
+  "v5_api_key_configured": true
+}
